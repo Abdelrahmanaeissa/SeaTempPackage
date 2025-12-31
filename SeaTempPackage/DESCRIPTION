@@ -1,0 +1,19 @@
+Package: SeaTempPackage
+Title: Calculates and Plots seawater tempeature in across different depths and years
+Version: 0.0.0.9000
+Authors@R: 
+    person("Abdelrahman-Eissa", "Savinjith Walisadeera", , "abdelrahman.eissa@estudiantat.upc.edu", role = c("aut", "cre"))
+Description: What the package does (one paragraph).
+License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
+    license
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports:
+    dplyr,
+    tidyr,
+    ggplot2,
+    stringr,
+    truncnorm,
+    utils
+    
